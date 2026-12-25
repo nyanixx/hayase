@@ -1,0 +1,23 @@
+[
+  {
+    "manifestVersion": 2,
+    "deprecated": false,
+    "name": "RuTracker Anime",
+    "description": "Search anime torrents on RuTracker by title and episode.",
+    "id": "rutracker-anime-hayase",
+    "version": "1.1.1",
+    "type": "torrent",
+    "accuracy": "medium",
+    "ratio": 0,
+    "icon": "https://rutracker.org/favicon.ico",
+    "media": "both",
+    "url": "aHR0cHM6Ly9ydXRyYWNrZXIub3Jn",
+    "languages": [
+      "ALL"
+    ],
+    "update": "https://raw.githubusercontent.com/nyanixx/hayase/main/index.json",
+    "code": "https://raw.githubusercontent.com/nyanixx/hayase/main/rutracker.js",
+    "updatePeers": false,
+    "rateLimit": 1
+  }
+]
