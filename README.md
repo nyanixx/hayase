@@ -1,28 +1,15 @@
-# RuTracker Anime для Hayase
+# RuTracker Anime for Hayase
 
-Торрент-расширение Hayase для поиска аниме-раздач на RuTracker.
+Hayase torrent source for searching anime releases on RuTracker.
 
-## Возможности
+## Install
 
-- Поиск выбранной серии по названию и номеру эпизода (single).
-- Поиск целого сезона/сборника (batch) и аниме-фильмов (movie).
-- Извлечение названия, размера, сидов, личей, числа скачиваний и даты, если они присутствуют в выдаче.
-- Учитывает exclusions Hayase и удаляет дубликаты.
-- Возвращает magnet-ссылку, если она найдена, иначе — ссылку RuTracker на скачивание .torrent.
+In Hayase open Settings → Extensions → Repositories and import this repository index:
 
-Hayase получает метаданные торрента и воспроизводит видео через BitTorrent. Само расширение не транслирует видео.
+https://raw.githubusercontent.com/nyanixx/hayase/main/index.json
 
-## Установка
+Then enable **RuTracker Anime**.
 
-1. Откройте Hayase → Settings → Extensions → Repositories.
-2. Добавьте URL манифеста: https://raw.githubusercontent.com/nyanixx/hayase/main/manifest.json
-3. Нажмите Import Extensions и включите RuTracker Anime.
+## Notes
 
-## Ограничения
-
-- Авторизация RuTracker не реализована. Если сайт требует вход, расширение покажет ошибку.
-- CAPTCHA и антибот-защита не обходятся.
-- При изменении HTML-разметки RuTracker парсер может потребовать обновления.
-- Код проверен статически; фактическая работа зависит от доступности RuTracker, CORS и текущей разметки сайта.
-
-Используйте расширение только для материалов, которые разрешено скачивать и смотреть в вашем регионе.
+The extension searches anime titles and episode numbers and returns torrent metadata. RuTracker login and CAPTCHA are not supported. Search depends on RuTracker availability, its current HTML layout, and Hayase CORS handling. Use only content you are authorized to access.
