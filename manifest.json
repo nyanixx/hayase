@@ -1,0 +1,23 @@
+[
+  {
+    "manifestVersion": 2,
+    "deprecated": false,
+    "name": "RuTracker Anime",
+    "description": "Поиск аниме-раздач на RuTracker по названию и номеру серии с передачей торрента в Hayase.",
+    "id": "rutracker-anime-hayase",
+    "version": "1.1.0",
+    "type": "torrent",
+    "accuracy": "medium",
+    "icon": "https://rutracker.org/favicon.ico",
+    "media": "both",
+    "url": "aHR0cHM6Ly9ydXRyYWNrZXIub3Jn",
+    "languages": [
+      "RU",
+      "JP",
+      "US"
+    ],
+    "rateLimit": 1,
+    "updatePeers": false,
+    "code": "https://raw.githubusercontent.com/nyanixx/hayase/main/rutracker.js"
+  }
+]
